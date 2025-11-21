@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mental Health of Student Athletes</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #0b1220, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 60px;
+    }
+    .container {
+      max-width: 900px;
+      width: 100%;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+      text-align: center;
+    }
+    header {
+      margin-bottom: 18px;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      margin: 0 0 6px;
+      letter-spacing: 0.2px;
+    }
+    .hint { 
+      color: var(--muted); 
+      font-weight: 500; 
+      font-size: 0.9rem; 
+    }
+    .bottom-bar {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      background-color: #1f2937;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.3);
+    }
+    .bottom-bar a {
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: #000;
+    }
+    .left-btn {
+      background-color: #ff0000;
+    }
+    .right-btn {
+      background-color: #ff0000;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="card" role="region" aria-labelledby="pageTitle">
+      <header>
+        <h1 id="pageTitle">Mental Health 101</h1>
+      </header>
+
+      <!-- Added image -->
+      <img src="MH101.jpg.png" alt="Illustration representing mental health awareness" />
+
+      <p class="hint">
+        Mental health is about how you think, feel, and handle life’s challenges. Just like physical health, it needs care and attention. Feeling sad, anxious, tired, or losing motivation are signs to talk to someone like a counselor, coach, or trusted friend. Always remember, getting help is a sign of strength, not weakness.
+      </p>
+    </div>
+  </main>
+
+  <!-- Bottom bar with links -->
+  <div class="bottom-bar">
+    <a href="index 6.html" class="right-btn">Data</a>
+  </div>
+</body>
+</html>

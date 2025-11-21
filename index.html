@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mental Health for Student Athletes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --accent: #ff7ce7;
+      --accent-2: #ff5c7a;
+      --text: #e8edf2;
+      --muted: #aab3bd;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: radial-gradient(1200px 600px at 50% 20%, #121624 0%, var(--bg) 50%, #080a11 100%);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    .wrap {
+      min-height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 900px;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      backdrop-filter: blur(6px);
+      overflow: hidden;
+      box-shadow: 0 30px 70px rgba(0,0,0,0.45);
+    }
+
+    .header {
+      position: relative;
+      padding: 2.5rem 2rem 1rem;
+      text-align: center;
+    }
+
+    .title {
+      margin: 0;
+      font-size: clamp(1.6rem, 4.5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: 0.4px;
+    }
+
+    .subtitle {
+      margin: 0.35rem 0 1.3rem;
+      font-size: clamp(1rem, 2.8vw, 1.25rem);
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .hint {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .stage {
+      position: relative;
+      padding: 1rem 2rem 2rem;
+    }
+
+    /* Clickable area */
+    .cta {
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      color: inherit;
+      outline: none;
+    }
+
+    .cta:focus-visible .focus-ring {
+      opacity: 1;
+    }
+
+    .focus-ring {
+      position: absolute;
+      inset: 10px;
+      border-radius: 14px;
+      border: 2px dashed rgb(255, 118, 250);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    /* Brain container */
+    .brain {
+      width: min(700px, 90vw);
+      height: auto;
+      filter: drop-shadow(0 20px 40px rgb(255, 113, 250));
+      cursor: pointer;
+      transition: transform 140ms ease;
+    }
+
+    .cta:hover .brain {
+      transform: scale(1.02);
+    }
+
+    /* Pulsing / surge */
+    @keyframes pulseGlow {
+      0%, 100% { filter: drop-shadow(0 0 0 rgba(197, 133, 201, 0)); }
+      50% { filter: drop-shadow(0 0 22px rgb(236, 139, 236)); }
+    }
+
+    @keyframes tremor {
+      0%   { transform: translate(0, 0); }
+      20%  { transform: translate(0.6px, -0.8px); }
+      40%  { transform: translate(-0.7px, 1px); }
+      60%  { transform: translate(0.9px, 0.6px); }
+      80%  { transform: translate(-0.6px, -0.7px); }
+      100% { transform: translate(0, 0); }
+    }
+
+    /* Particle burst */
+    @keyframes burst {
+      0%   { transform: scale(0.9); opacity: 0.0; }
+      20%  { transform: scale(1.02); opacity: 0.8; }
+      60%  { transform: scale(1.06); opacity: 0.35; }
+      100% { transform: scale(1.1); opacity: 0; }
+    }
+
+    .surge { animation: pulseGlow 2.4s ease-in-out infinite; }
+    .shiver { animation: tremor 0.45s linear infinite; }
+    .burst { animation: burst 1.8s ease-out infinite; transform-origin: 50% 50%; }
+
+    /* Footer */
+    .footer {
+      padding: 0 2rem 2rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header class="header">
+        <h1 class="title">Mental Health for Student Athletes</h1>
+        <p class="subtitle">Understanding pressure, finding balance, and building resilience</p>
+      </header>
+
+      <div class="stage">
+        <a class="cta" href="index 1.html" aria-label="Go to the next page">
+          <span class="focus-ring" aria-hidden="true"></span>
+
+          <!-- Stylized “about to explode” brain -->
+          <svg class="brain surge" viewBox="0 0 800 520" role="img" aria-label="Exploding brain illustration">
+            <defs>
+              <radialGradient id="brainFill" cx="50%" cy="45%" r="60%">
+                <stop offset="0%" stop-color="pink"/>
+                <stop offset="0%" stop-color="pink"/>
+                <stop offset="50%" stop-color="pink"/>
+                <stop offset="100%" stop-color="pink"/>
+              </radialGradient>
+
+              <radialGradient id="" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffb6c1"/>
+                <stop offset="40%" stop-color="#ffb8c6"/>
+                <stop offset="100%" stop-color="#ff5c7a"/>
+              </radialGradient>
+
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="6" result="blur"/>
+                <feColorMatrix in="blur" type="matrix"
+                  values="1 0 0 0 0
+                          0 1 0 0 0
+                          0 0 1 0 0
+                          0 0 0 18 -8"/>
+              </filter>
+            </defs>
+
+            <!-- Background aura -->
+            <circle cx="400" cy="240" r="220" fill="url(#brainFill)" opacity="0.12"/>
+            <circle cx="400" cy="240" r="220" fill="url(#brainFill)" filter="url(#glow)" opacity="0.45"/>
+
+            <!-- Brain shape (stylized) -->
+            <g class="shiver">
+              <path d="M220,210
+                       c-40,-70 30,-150 120,-150
+                       c40,0 70,10 95,25
+                       c20,-10 50,-15 75,-10
+                       c90,20 140,110 90,180
+                       c30,50 -10,110 -70,125
+                       c-25,6 -55,1 -80,-12
+                       c-20,12 -45,20 -70,20
+                       c-80,0 -150,-60 -160,-140
+                       z"
+                    fill="url(#brainFill)" stroke="#0a1615" stroke-width="3" />
+
+              <!-- Fissures -->
+              <path d="M300,140 c20,10 30,25 40,35
+                       M360,180 c-10,15 -5,35 10,50
+                       M420,160 c25,15 45,40 40,65
+                       M460,240 c-10,25 -30,45 -55,55
+                       M520,210 c15,25 15,55 -5,80"
+                    stroke="#0f2f2b" stroke-width="4" fill="none" opacity="0.85" />
+            </g>
+
+            <!-- Hotspot (about-to-explode core) -->
+            <circle cx="480" cy="210" r="36" fill="url(#hotspot)" filter="url(#glow)"/>
+
+            <!-- Particles burst -->
+            <g class="burst">
+              <!-- radial dots -->
+              <circle cx="560" cy="180" r="6" fill="#ff8ea3"/>
+              <circle cx="530" cy="140" r="5" fill="#ff8ea3"/>
+              <circle cx="610" cy="210" r="7" fill="#ff8ea3"/>
+              <circle cx="570" cy="260" r="6" fill="#ff8ea3"/>
+              <circle cx="520" cy="280" r="5" fill="#ff8ea3"/>
+              <circle cx="600" cy="140" r="5" fill="#ff8ea3"/>
+              <circle cx="640" cy="220" r="6" fill="#ff8ea3"/>
+              <circle cx="590" cy="300" r="5" fill="#ff8ea3"/>
+            </g>
+
+            <!-- Guidance text -->
+            <text x="400" y="460" text-anchor="middle"
+                  fill="#aab3bd" font-size="18" font-weight="600">
+              Tap or click the brain to continue →
+            </text>
+          </svg>
+        </a>
+      </div>
+
+      <footer class="footer">
+        <span>Designed for students under pressure, aiming for clarity, balance, and support.</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
+<!-- Existing content above -->
+
+<!-- Corner buttons -->
+<a href="index 8.html" class="corner-btn right">About</a>
+<a href="index 5.html" class="corner-btn left">M.H.101</a>
+
+<style>
+  .corner-btn {
+    position: fixed;
+    bottom: 20px;
+    padding: 0.7rem 1.2rem;
+    background: #ff0000;
+    color: #0b0e14;
+    font-weight: 700;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  .corner-btn:hover {
+    background: #16bfa2;
+  }
+  .corner-btn.right {
+    right: 20px;
+  }
+  .corner-btn.left {
+    left: 20px;
+  }
+</style>
+

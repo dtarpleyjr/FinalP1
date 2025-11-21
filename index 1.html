@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mental Health of Student Athletes</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #0b1220, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;              /* enable flexbox */
+      justify-content: center;    /* center horizontally */
+      align-items: center;        /* center vertically */
+      padding-bottom: 60px;       /* space for bottom bar */
+    }
+    .container {
+      max-width: 900px;
+      width: 100%;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+      text-align: center; /* center text inside */
+    }
+    header {
+      margin-bottom: 18px;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      margin: 0 0 6px;
+      letter-spacing: 0.2px;
+    }
+    .hint { color: var(--muted); font-weight: 500; font-size: 0.9rem; }
+    .bottom-bar {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      background-color: #1f2937;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.3);
+    }
+    .bottom-bar a {
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: #000;
+    }
+    .left-btn {
+      background-color: #ff0000;
+    }
+    .right-btn {
+      background-color: #ff0000;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="card" role="region" aria-labelledby="pageTitle">
+  <header>
+    <h1 id="pageTitle">Student Athletes</h1>
+  </header>
+
+  <!-- Add your image here -->
+  <img src="studentathletes.jpg.png" alt="Student Athletes" style="max-width:100%; border-radius:10px; margin:20px 0;">
+
+  <p class="hint">
+    Self care: It is important that you make the time to rest your body. Making sure you are consuming healthy foods, no matter the routine or health plan. Consuming the right food can help with recovery and performance. It is important to take time away from the sport you play and classes you take, to relax the mind and find another way that will make you happy and enjoy it.
+  </p>
+  <p>
+    Balancing sports/school: It is important that you use a planner because it helps with planning out when do you certain assignment so your not overwhelmed when it comes to having practices, lifts, and conditioning. Following that, it is important that your priorites are straight. Last, don't be afraid to ask for help, your coaches and teacher are there for you. Remember your not weak.
+  </p>
+  <p class="hint">
+    Managing performance anxiety: It is important to focus on what you can control and to help improve that is to just take deep breaths, but always remember it's just one game or a test. That doesn't define who you are at the end of the day. Keep going!
+  </p>
+  <p>
+    Exercises: Try stretching, meditation, or even journaling to try and calm your mind down and help your body recover after practice, test, or any challenge you may encounter throughout life.
+  </p>
+</div>
+
+  </main>
+
+  <!-- Bottom bar with links -->
+  <div class="bottom-bar">
+    <a href="index 2.html" class="left-btn">For Coaches</a>
+    <a href="index 3.html" class="right-btn">Contact</a>
+  </div>
+</body>
+</html>

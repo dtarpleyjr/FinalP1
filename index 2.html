@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mental Health of Student Athletes</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #0b1220, var(--bg));
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;              /* enable flexbox */
+      justify-content: center;    /* center horizontally */
+      align-items: center;        /* center vertically */
+      padding-bottom: 60px;       /* space for bottom bar */
+    }
+    .container {
+      max-width: 900px;
+      width: 100%;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+      text-align: center; /* center text inside */
+    }
+    header {
+      margin-bottom: 18px;
+    }
+    header h1 {
+      font-size: 1.4rem;
+      margin: 0 0 6px;
+      letter-spacing: 0.2px;
+    }
+    .hint { 
+      color: var(--muted); 
+      font-weight: 500; 
+      font-size: 0.9rem; 
+    }
+    .bottom-bar {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      background-color: #1f2937;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.3);
+    }
+    .bottom-bar a {
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: #000;
+    }
+    .left-btn {
+      background-color: #ff0000;
+    }
+    .right-btn {
+      background-color: #ff0000;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="card" role="region" aria-labelledby="pageTitle">
+      <header>
+        <h1 id="pageTitle">For Coaches</h1>
+      </header>
+
+      <!-- Added image -->
+      <img src="coaches.jpg.png" alt="Coaches supporting athletes">
+
+      <p class="hint">
+        Recognizing: For athletes look out for the changes in mood, sleep, or motivation. If someone seems distant, sad, or stressed all the time, they may need help.
+      </p>
+      <p>
+        How to support: Listen without judging, check in often, and remind them it's okay to ask for help. It is very important to be present in someones life as well as being nice.
+      </p>
+      <p class="hint">
+        Creating a healthy team culture: Try encouraging open conversations. Celebrate effort, yes a win is a win but a loss is a loss and the only thing that matters is the effort. Make mental health just as important as physical health.
+      </p>
+      <p>
+        Training: Take a mental health training course to learn how to spot warning signs and support teammates.
+      </p>
+    </div>
+  </main>
+
+  <!-- Bottom bar with links -->
+  <div class="bottom-bar">
+    <a href="index 3.html" class="right-btn">Contact</a>
+  </div>
+</body>
+</html>
